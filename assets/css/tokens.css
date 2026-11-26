@@ -1,0 +1,23 @@
+:root {
+  --green-900: #0F3D2A;
+  --green-800: #164B34;
+  --green-700: #1B5E3F;
+  --gold-500: #C9A24B;
+  --gold-300: #E4CA83;
+  --cream-50: #FAF6EC;
+  --cream-100: #F2EBDD;
+  --ink-900: #14110F;
+  --ink-700: #4A443D;
+  --ink-500: #797168;
+  --line: rgba(201, 162, 75, .32);
+  --white: #fff;
+  --font-heading: 'Cormorant Garamond', 'Times New Roman', serif;
+  --font-body: 'Be Vietnam Pro', Arial, sans-serif;
+  --container: 1480px;
+  --gutter: clamp(24px, 4vw, 88px);
+  --header-height: 92px;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --shadow-soft: 0 18px 55px rgba(15, 61, 42, .09);
+  --radius-sm: 3px;
+  --radius-md: 6px;
+}

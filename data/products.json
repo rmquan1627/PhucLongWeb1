@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pl-001", "slug": "tra-sua-phuc-long", "name": "Trà Sữa Phúc Long", "category": "tea", "price": 59000,
+    "shortDescription": "Vị trà đậm đà quyện cùng vị sữa dịu êm.",
+    "description": "Sự kết hợp hài hòa giữa cốt trà được tuyển chọn và vị sữa béo dịu, tạo nên trải nghiệm thân thuộc mang dấu ấn Phúc Long.",
+    "origin": "Trà tuyển chọn", "flavor": "Đậm trà · Béo dịu · Hậu vị kéo dài", "tags": ["Bán chạy", "Đặc trưng"],
+    "images": ["https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Vừa · M","price":0},{"id":"L","label":"Lớn · L","price":10000}], "sugar": ["100%","70%","50%","30%","Không đường"], "ice": ["100%","70%","50%","30%","Không đá"], "toppings": [{"id":"pearl","label":"Trân châu","price":10000},{"id":"jelly","label":"Thạch trà","price":10000},{"id":"pudding","label":"Pudding","price":12000}]}
+  },
+  {
+    "id": "pl-002", "slug": "tra-dao-cam-sa", "name": "Trà Đào Cam Sả", "category": "tea", "price": 55000,
+    "shortDescription": "Thanh mát với đào vàng, cam tươi và hương sả.",
+    "description": "Nền trà thanh cùng đào vàng mọng, cam tươi và chút hương sả thoảng nhẹ, dành cho những khoảnh khắc cần sự tươi mới.",
+    "origin": "Trà pha chế tại cửa hàng", "flavor": "Thanh mát · Hương cam · Thoảng sả", "tags": ["Tươi mát"],
+    "images": ["https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1513558161293-cdae741d6b8d?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Vừa · M","price":0},{"id":"L","label":"Lớn · L","price":10000}], "sugar": ["100%","70%","50%","30%","Không đường"], "ice": ["100%","70%","50%","30%","Không đá"], "toppings": [{"id":"peach","label":"Thêm đào","price":12000},{"id":"jelly","label":"Thạch trà","price":10000}]}
+  },
+  {
+    "id": "pl-003", "slug": "tra-xanh-latte", "name": "Trà Xanh Latte", "category": "tea", "price": 59000,
+    "shortDescription": "Hương trà xanh tinh tế trong lớp sữa mịn.",
+    "description": "Trà xanh có hương thơm thanh sạch, kết hợp cùng sữa mịn tạo nên thức uống cân bằng giữa vị trà và vị béo.",
+    "origin": "Trà xanh tuyển chọn", "flavor": "Thơm thanh · Mượt · Hậu vị nhẹ", "tags": ["Trà xanh"],
+    "images": ["https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Vừa · M","price":0},{"id":"L","label":"Lớn · L","price":10000}], "sugar": ["100%","70%","50%","30%","Không đường"], "ice": ["100%","70%","50%","30%","Không đá"], "toppings": [{"id":"pearl","label":"Trân châu","price":10000},{"id":"pudding","label":"Pudding","price":12000}]}
+  },
+  {
+    "id": "pl-004", "slug": "tra-olong-sua", "name": "Trà Oolong Sữa", "category": "tea", "price": 55000,
+    "shortDescription": "Hương oolong thanh, hậu vị ngọt sâu.",
+    "description": "Cốt trà oolong giàu hương thơm được phối cùng sữa để giữ lại nét thanh dịu và hậu vị ngọt tự nhiên.",
+    "origin": "Trà oolong", "flavor": "Hương hoa · Dịu · Hậu ngọt", "tags": ["Oolong"],
+    "images": ["https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Vừa · M","price":0},{"id":"L","label":"Lớn · L","price":10000}], "sugar": ["100%","70%","50%","30%","Không đường"], "ice": ["100%","70%","50%","30%","Không đá"], "toppings": [{"id":"pearl","label":"Trân châu","price":10000},{"id":"jelly","label":"Thạch trà","price":10000}]}
+  },
+  {
+    "id": "pl-005", "slug": "ca-phe-sua-da", "name": "Cà Phê Sữa Đá", "category": "coffee", "price": 49000,
+    "shortDescription": "Cà phê đậm vị, cân bằng với sữa đặc.",
+    "description": "Vị cà phê đậm đà theo phong cách Việt Nam, kết hợp với sữa đặc tạo nên thức uống tỉnh táo và đầy lưu luyến.",
+    "origin": "Hạt cà phê Việt Nam", "flavor": "Đậm · Cân bằng · Hậu vị cacao", "tags": ["Cà phê Việt"],
+    "images": ["https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Vừa · M","price":0},{"id":"L","label":"Lớn · L","price":10000}], "sugar": ["Mặc định","Ít ngọt","Không sữa đặc"], "ice": ["100%","70%","50%","Ít đá","Không đá"], "toppings": []}
+  },
+  {
+    "id": "pl-006", "slug": "bac-xiu", "name": "Bạc Xỉu", "category": "coffee", "price": 49000,
+    "shortDescription": "Vị sữa dịu dàng, điểm chút cà phê thơm.",
+    "description": "Một cách thưởng thức cà phê nhẹ nhàng hơn: sữa thơm béo cùng chút cà phê tạo nên dư vị mềm mại.",
+    "origin": "Cà phê Việt Nam", "flavor": "Sữa dịu · Cà phê thơm · Êm", "tags": ["Dịu nhẹ"],
+    "images": ["https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Vừa · M","price":0},{"id":"L","label":"Lớn · L","price":10000}], "sugar": ["Mặc định","Ít ngọt","Không sữa đặc"], "ice": ["100%","70%","50%","Ít đá","Không đá"], "toppings": []}
+  },
+  {
+    "id": "pl-007", "slug": "americano-da", "name": "Americano Đá", "category": "coffee", "price": 45000,
+    "shortDescription": "Cà phê espresso thanh, sáng và rõ vị.",
+    "description": "Espresso hòa cùng nước tinh khiết và đá, làm nổi bật sắc thái nguyên bản của hạt cà phê.",
+    "origin": "Hạt cà phê tuyển chọn", "flavor": "Sạch vị · Cân bằng · Tỉnh táo", "tags": ["Nguyên bản"],
+    "images": ["https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Vừa · M","price":0},{"id":"L","label":"Lớn · L","price":10000}], "sugar": ["Không đường","Thêm đường"], "ice": ["100%","70%","50%","Ít đá","Không đá"], "toppings": []}
+  },
+  {
+    "id": "pl-008", "slug": "caramel-macchiato", "name": "Caramel Macchiato", "category": "coffee", "price": 59000,
+    "shortDescription": "Espresso, sữa mịn và caramel thơm nồng.",
+    "description": "Lớp sữa mịn nâng đỡ hương espresso, kết thúc bằng vị caramel ngọt nhẹ đầy cuốn hút.",
+    "origin": "Espresso pha tại cửa hàng", "flavor": "Thơm · Béo mượt · Caramel", "tags": ["Signature"],
+    "images": ["https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Vừa · M","price":0},{"id":"L","label":"Lớn · L","price":10000}], "sugar": ["Mặc định","Ít ngọt"], "ice": ["100%","70%","50%","Ít đá"], "toppings": [{"id":"espresso","label":"Thêm shot espresso","price":15000}]}
+  },
+  {
+    "id": "pl-009", "slug": "matcha-da-xay", "name": "Matcha Đá Xay", "category": "blended", "price": 65000,
+    "shortDescription": "Matcha thơm mát xay cùng sữa và đá.",
+    "description": "Matcha mang sắc xanh tự nhiên, xay mịn cùng sữa tạo nên kết cấu mát lạnh và hương trà rõ nét.",
+    "origin": "Matcha tuyển chọn", "flavor": "Trà xanh · Mát lạnh · Mịn", "tags": ["Đá xay"],
+    "images": ["https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Vừa · M","price":0},{"id":"L","label":"Lớn · L","price":12000}], "sugar": ["100%","70%","50%","30%"], "ice": ["Mặc định"], "toppings": [{"id":"cream","label":"Kem tươi","price":12000},{"id":"pearl","label":"Trân châu","price":10000}]}
+  },
+  {
+    "id": "pl-010", "slug": "cookie-da-xay", "name": "Cookie Đá Xay", "category": "blended", "price": 65000,
+    "shortDescription": "Chocolate cookie xay mịn, đậm đà.",
+    "description": "Cookie chocolate hòa quyện cùng sữa và đá xay, mang đến kết cấu mịn màng với những điểm nhấn giòn vui miệng.",
+    "origin": "Pha chế tại cửa hàng", "flavor": "Chocolate · Béo · Giòn nhẹ", "tags": ["Đá xay"],
+    "images": ["https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Vừa · M","price":0},{"id":"L","label":"Lớn · L","price":12000}], "sugar": ["100%","70%","50%"], "ice": ["Mặc định"], "toppings": [{"id":"cream","label":"Kem tươi","price":12000}]}
+  },
+  {
+    "id": "pl-011", "slug": "croissant-bo", "name": "Croissant Bơ", "category": "bakery", "price": 39000,
+    "shortDescription": "Lớp vỏ vàng giòn, ruột bánh mềm xốp.",
+    "description": "Chiếc bánh sừng bò với nhiều lớp bột mỏng, thơm bơ, phù hợp khi dùng cùng trà hoặc cà phê.",
+    "origin": "Bánh nướng trong ngày", "flavor": "Thơm bơ · Giòn lớp · Mềm xốp", "tags": ["Bánh ngọt"],
+    "images": ["https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"1 phần","price":0}], "sugar": [], "ice": [], "toppings": []}
+  },
+  {
+    "id": "pl-012", "slug": "hop-tra-bao-loc", "name": "Hộp Trà Bảo Lộc", "category": "gifts", "price": 289000,
+    "shortDescription": "Món quà tinh tế mang hương trà cao nguyên.",
+    "description": "Hộp trà quà tặng lấy cảm hứng từ vùng trà Bảo Lộc. Thiết kế mẫu minh họa; quy cách và trọng lượng sẽ được cập nhật theo sản phẩm thực tế.",
+    "origin": "Bảo Lộc, Lâm Đồng · thông tin minh họa", "flavor": "Thanh hương · Hậu vị dịu · Lưu hương", "tags": ["Quà tặng", "Premium"],
+    "images": ["https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=1100&q=85", "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1100&q=85"],
+    "options": {"sizes": [{"id":"M","label":"Hộp tiêu chuẩn","price":0}], "sugar": [], "ice": [], "toppings": []}
+  }
+]

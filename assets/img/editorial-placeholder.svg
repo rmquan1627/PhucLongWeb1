@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="title">
+  <title id="title">Phúc Long — hình ảnh đang cập nhật</title>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173F2D"/><stop offset="1" stop-color="#0B2E20"/></linearGradient><linearGradient id="cup" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7F0E1"/><stop offset="1" stop-color="#D9CBAE"/></linearGradient></defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/><circle cx="900" cy="220" r="290" fill="#C9A24B" opacity=".08"/><circle cx="200" cy="1050" r="300" fill="#C9A24B" opacity=".07"/>
+  <g fill="none" stroke="#C9A24B" opacity=".55" stroke-width="3"><path d="M80 80H1120V1120H80Z"/><path d="M150 150H1050V1050H150Z" opacity=".3"/></g>
+  <g transform="translate(600 560)"><path d="M-185 -90H185L155 210Q0 285 -155 210Z" fill="url(#cup)"/><path d="M185 -45H255Q290 -45 280 20Q270 100 160 95" fill="none" stroke="#E9DEC7" stroke-width="27"/><path d="M-180 -90H180" stroke="#C9A24B" stroke-width="12"/><path d="M-75 -130C-120 -190 -45 -215 -70 -275M0 -130C-45 -190 35 -215 10 -275M70 -130C25 -190 100 -215 85 -275" fill="none" stroke="#E9DEC7" stroke-width="8" stroke-linecap="round" opacity=".7"/></g>
+  <text x="600" y="930" fill="#FAF6EC" font-family="Georgia,serif" font-size="54" text-anchor="middle" letter-spacing="8">PHÚC LONG</text><text x="600" y="985" fill="#C9A24B" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" letter-spacing="8">TEA · COFFEE · VIETNAM</text>
+</svg>

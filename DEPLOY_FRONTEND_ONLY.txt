@@ -1,0 +1,7 @@
+PHUC LONG FRONTEND-ONLY DEPLOYMENT
+- Static HTML/CSS/JS only
+- No /api directory
+- No vercel.json functions
+- No package.json / install step
+- No environment variables
+- Checkout is demonstration-only and does not send orders

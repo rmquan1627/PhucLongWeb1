@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">Lá trà cao nguyên Bảo Lộc</title>
+  <desc id="desc">Minh họa thực vật học những nhánh lá trà xanh trên nền giấy màu kem.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5EBDD"/><stop offset=".52" stop-color="#E9E0CE"/><stop offset="1" stop-color="#D7D1BB"/></linearGradient>
+    <linearGradient id="leafA" x1=".12" y1="0" x2=".88" y2="1"><stop stop-color="#65845D"/><stop offset=".5" stop-color="#315B3D"/><stop offset="1" stop-color="#173F2D"/></linearGradient>
+    <linearGradient id="leafB" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9DAA79"/><stop offset=".48" stop-color="#55734A"/><stop offset="1" stop-color="#234B36"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DCC17B"/><stop offset="1" stop-color="#A47A36"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+    <pattern id="grain" width="120" height="120" patternUnits="userSpaceOnUse"><circle cx="10" cy="18" r="1" fill="#806D4B" opacity=".14"/><circle cx="82" cy="73" r="1" fill="#806D4B" opacity=".12"/><path d="M24 102l16-2M92 20l12-1" stroke="#806D4B" opacity=".08"/></pattern>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#paper)"/>
+  <rect width="1200" height="1500" fill="url(#grain)"/>
+  <circle cx="1000" cy="230" r="250" fill="#D8C69E" opacity=".18"/>
+  <circle cx="160" cy="1300" r="320" fill="#9EAA80" opacity=".13"/>
+  <path d="M130 1320C370 1100 410 900 585 710S875 370 1060 120" fill="none" stroke="#3B5D3D" stroke-width="28" stroke-linecap="round" opacity=".12" filter="url(#shadow)"/>
+  <g stroke="#31563A" stroke-linecap="round" fill="none">
+    <path d="M145 1320C350 1110 390 910 575 720S850 410 1045 145" stroke-width="15"/>
+    <path d="M340 1100C260 1010 190 925 110 835M490 830C620 840 735 795 855 705M660 625C600 505 560 390 565 270M825 445C960 440 1065 390 1140 310" stroke-width="8"/>
+  </g>
+  <g stroke="#D8C58D" stroke-width="5" stroke-linejoin="round">
+    <path d="M112 838C20 700 55 555 205 480C278 612 245 752 112 838Z" fill="url(#leafB)"/>
+    <path d="M115 833C135 700 171 591 202 488M140 700l-70-58M164 636l75-57" fill="none"/>
+    <path d="M330 1110C185 1082 110 967 135 830C285 837 382 944 330 1110Z" fill="url(#leafA)"/>
+    <path d="M330 1108C258 1000 194 918 140 838M245 980l-82-4M280 1033l12-85" fill="none"/>
+    <path d="M850 710C870 550 1000 470 1135 520C1120 675 1000 770 850 710Z" fill="url(#leafB)"/>
+    <path d="M858 707C955 628 1040 570 1128 526M990 598l-5-86M1045 565l53 22" fill="none"/>
+    <path d="M570 725C440 625 435 480 535 375C660 475 687 620 570 725Z" fill="url(#leafA)"/>
+    <path d="M570 720C555 590 545 485 538 382M555 580l-75-60M563 520l72-58" fill="none"/>
+    <path d="M665 627C730 470 865 420 980 492C920 635 790 700 665 627Z" fill="url(#leafB)"/>
+    <path d="M670 625C790 555 875 515 972 496M805 546l-5-75M860 520l44 28" fill="none"/>
+  </g>
+  <g fill="#C9A24B" opacity=".85"><circle cx="400" cy="950" r="5"/><circle cx="740" cy="820" r="4"/><circle cx="910" cy="360" r="5"/></g>
+  <path d="M72 72H1128V1428H72Z" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".7"/>
+  <g fill="#31563A" opacity=".75" font-family="Georgia,serif"><text x="105" y="1380" font-size="24" letter-spacing="7">BAO LOC · TEA ORIGIN</text><text x="105" y="1418" font-size="14" letter-spacing="4">BOTANICAL STUDY / VIETNAM</text></g>
+</svg>
